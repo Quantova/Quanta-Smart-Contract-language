@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this software please cite it as below.
+title: Quanta
+abstract: The smart contract language and compiler of Quantova, with built in ML-DSA and SLH-DSA post quantum signature verification, where reentrancy, overflow, forged authorization and front running fail to compile.
+authors:
+  - family-names: O'Neil
+    given-names: Paul
+    affiliation: Quantova
+repository-code: https://github.com/Quantova/Quanta-Smart-Contract-language
+url: https://quantova.org
+license: Apache-2.0
+keywords:
+  - smart contract language
+  - compiler
+  - post-quantum cryptography
+  - ML-DSA
+  - SLH-DSA
