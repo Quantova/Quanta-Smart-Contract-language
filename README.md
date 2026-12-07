@@ -58,7 +58,7 @@ The examples directory holds contracts written in Quanta, among them a token, an
 
 ## Status and honesty
 
-Quanta is at the testnet stage of Quantova. The compiler and its checker are covered by tests across the workspace, including the exploit corpus. The cryptography it targets is a from scratch reference implementation validated against the NIST test vectors and has not been independently audited. Nothing here is audited, unbreakable, or production secure. Quanta is described by what it does, which is to make a set of exploit classes inexpressible and to emit a post quantum container.
+Quanta is at the testnet stage of Quantova. The compiler and its checker are covered by tests across the workspace, including the exploit corpus. The cryptography it targets is a from scratch reference implementation validated against the NIST test vectors. The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and Quanta and the Quantova cryptography are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test it for rewards. Nothing here is unbreakable or production secure. Quanta is described by what it does, which is to make a set of exploit classes inexpressible and to emit a post quantum container.
 
 ## Governance and license
 
