@@ -12,8 +12,8 @@ license.workspace = true
 quanta-lexer = { path = "../quanta-lexer" }
 quanta-ast = { path = "../quanta-ast" }
 quanta-typeck = { path = "../quanta-typeck" }
-qtv-vm = { git = "https://github.com/Quantova/QVM.git", rev = "4a7854f25ea56d6df69addc314675c9e75f3b3bc" }
-qtv-crypto = { git = "https://github.com/Quantova/Q-Crypto.git", rev = "38f41dede65ed1918e89402c61b711defe16ae26" }
+qtv-vm = { git = "https://github.com/Quantova/QVM.git", rev = "1dcb2117540b066ea6f4cf1421dc285f52a854e6" }
+qtv-crypto = { git = "https://github.com/Quantova/Q-Crypto.git", rev = "fa3dbad6e27dadba952df9291b98e30c51f99ca9" }
 
 [dev-dependencies]
 quanta-parser = { path = "../quanta-parser" }
